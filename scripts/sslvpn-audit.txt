@@ -1,0 +1,13 @@
+# Paste into the FortiGate CLI; review the output against the hardening checklist.
+get system status
+show full-configuration vpn ssl settings
+show vpn ssl web portal
+show user group
+show user saml
+show user local
+get vpn ssl monitor
+show firewall policy | grep -f ssl.root
+diagnose sys session filter dport 443
+get system performance status
+# Look for: idle-timeout 300 (default), dns-server1 0.0.0.0, force-two-factor-auth disable,
+# servercert Fortinet_Factory, source-address all, "default-portal" pointing to full-access.
