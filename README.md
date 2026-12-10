@@ -3,6 +3,13 @@
 > **Use this when:** a branch FortiGate needs tunnel-mode remote access for a small group of users.
 > **Platforms:** FortiOS 7.0–7.4 (see note on 7.6)  ·  **Effort:** 1–2 h  ·  **Risk:** Medium (internet-facing service)
 
+> [!NOTE]
+> **In plain words:** This gives a small group of people secure access to the office network from anywhere, through the office FortiGate firewall. The guide covers who is allowed in, what they can reach, timeouts, and blocking connections from countries you don't expect.
+>
+> **Who it helps:** Small offices with a FortiGate that need remote access.  
+> **What you end up with:** A working, locked-down remote-access VPN.  
+> **Real-world size:** 1–2 hours. The VPN faces the internet, so the security steps matter. Read the note on FortiOS 7.6 first.
+
 **At a glance**
 
 ```mermaid
