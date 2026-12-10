@@ -3,6 +3,15 @@
 > **Use this when:** a branch FortiGate needs tunnel-mode remote access for a small group of users.
 > **Platforms:** FortiOS 7.0–7.4 (see note on 7.6)  ·  **Effort:** 1–2 h  ·  **Risk:** Medium (internet-facing service)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  U["Remote user<br/>FortiClient"] -- "SSL VPN tunnel<br/>+ MFA" --> FG["Branch FortiGate"]
+  G["User group<br/>LDAP or SAML"] -.-> FG
+  FG -- "firewall policy" --> LAN["Internal resources"]
+```
+
 > ⚠️ **FortiOS 7.6.3 and later** no longer support SSL VPN tunnel mode on any model (web mode continues as *Agentless VPN*), and 7.6.0+ already dropped SSL VPN on some smaller models. Tunnel-mode configuration isn't carried over on upgrade, so migrate to **IPsec dial-up (FortiClient IKEv2)** before upgrading. Use Option B below for new builds.
 
 ## Contents
