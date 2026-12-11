@@ -302,6 +302,15 @@ On a connected test laptop, run [`Test-FortiVpnClient.ps1`](scripts/Test-FortiVp
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **FortiClient: "Credential or SSLVPN configuration is wrong (-7200)"**: Wrong user group, realm, or authentication settings.
+- **FortiClient: "Unable to establish the VPN connection. The VPN server may be unreachable (-14)"**: Port, certificate or TLS settings.
+- **FortiClient SSL VPN stuck at 98%**: Client adapter, DNS or routing issues on the PC.
+- **FortiGate SSL VPN tunnel mode removed in newer FortiOS**: Plan a move to IPsec dial-up or ZTNA.
+
 ## References
 **Fortinet**
 - [SSL VPN (FortiOS 7.4 administration guide)](https://docs.fortinet.com/document/fortigate/7.4.3/administration-guide/371626)
